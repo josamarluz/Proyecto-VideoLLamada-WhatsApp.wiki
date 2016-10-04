@@ -1,3 +1,3 @@
-PROYECTO
+# PROYECTO
 
-https://github.com/josamarluz/Proyecto-VideoLLamada-WhatsApp/issues
+### [Actividades ](https://github.com/josamarluz/Proyecto-VideoLLamada-WhatsApp/issues)
