@@ -1,0 +1,1 @@
+Este proyecto tiene como fin hacer una mejora a un siStema ya existente en este caso: WHATSAPP
